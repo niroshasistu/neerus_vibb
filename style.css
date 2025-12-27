@@ -1,0 +1,243 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Smooth transition for all buttons */
+.btn {
+  transition: all 0.3s ease;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar-bg {
+  background: linear-gradient(90deg, #e0c3fc, #8ec5fc);
+  padding: 10px 30px;
+}
+
+/* Brand */
+.navbar-brand {
+  font-family:'Playfair Display', serif;
+  color: #000000;
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+/* Nav links */
+.nav-link {
+  color: #ffffff;
+  font-weight: 500;
+  margin: 0 10px;
+  font-size: 0.95rem;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #3c096c;
+}
+
+/* Navbar toggler */
+.navbar-toggler {
+  background-color: #ffffff;
+  border: none;
+}
+
+form.d-flex {
+  align-items: center;
+}
+
+.form-control {
+  height: 42px;
+  font-size: 0.95rem;
+  border-radius: 8px;
+}
+
+/* Search Button */
+.btn-outline-light {
+  height: 42px;
+  padding: 0 18px;
+  font-size: 0.9rem;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.btn-outline-light:hover {
+  background-color: #3c096c;
+  border-color: #3c096c;
+  color: #ffffff;
+}
+
+/* =========================
+   LOGIN & SIGNUP BUTTONS
+========================= */
+.btn-login,
+.btn-signup {
+  height: 42px;
+  padding: 0 20px;
+  font-size: 0.95rem;
+  border-radius: 10px;
+  font-weight: 500;
+  margin-left: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-login {
+  min-width: 90px;
+  /* smaller */
+}
+
+.btn-signup {
+  min-width: 120px;
+  /* bigger */
+}
+
+/* Login */
+.btn-login {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+.btn-login:hover {
+  background-color: #3c096c;
+  border-color: #3c096c;
+}
+
+/* Signup */
+.btn-signup {
+  background-color: #3c096c;
+  color: #ffffff;
+  border: 1px solid #3c096c;
+}
+
+.btn-signup:hover {
+  background-color: #ffffff;
+  color: #3c096c;
+}
+
+.hero-btn {
+  padding: 14px 32px;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 10px;
+  min-width: 180px;
+  /* ensures same width */
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* Explore Events (filled) */
+.btn-primary {
+  background-color: #7c3aed;
+  color: #fff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #6d28d9;
+}
+
+/* Book Now (outline) */
+.btn-outline {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+}
+
+.btn-outline:hover {
+  background: #fff;
+  color: #000;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+.card {
+  height: 100%;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* =========================
+   GALLERY
+========================= */
+.gallery-img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+/* =========================
+   SERVICE CARDS
+========================= */
+.service-card {
+  height: 100%;
+}
+
+/* =========================
+   CUSTOM BUTTON COLOR
+========================= */
+.btn-warning,
+.btn-outline-warning {
+  background-color: #6f2cff;
+  border-color: #6f2cff;
+  color: #ffffff;
+}
+
+.btn-warning:hover,
+.btn-outline-warning:hover {
+  background-color: #ffffff;
+  color: #6f2cff;
+  border-color: #6f2cff;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media (max-width: 992px) {
+  .navbar-bg {
+    padding: 0 25px;
+    min-height: auto;
+  }
+
+  .hero-btn {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  h1 {
+    font-size: 2.4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar-bg {
+    padding: 15px 20px;
+  }
+
+  .gallery-img {
+    height: 180px;
+  }
+}
+
+@media (max-width: 576px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  .hero-btn {
+    font-size: 1rem;
+    padding: 12px 26px;
+  }
+}
